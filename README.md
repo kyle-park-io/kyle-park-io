@@ -66,3 +66,7 @@
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/kyleparkio)
 
 </div>
+
+## License
+
+This repository is public for reading. All rights reserved by Kyle Park.
